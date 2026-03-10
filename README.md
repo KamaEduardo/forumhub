@@ -1,5 +1,11 @@
 # FórumHub API
 
+![Java](https://img.shields.io/badge/Java-21-orange)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.x-green)
+![MySQL](https://img.shields.io/badge/MySQL-8-blue)
+![JWT](https://img.shields.io/badge/Auth-JWT-black)
+![Status](https://img.shields.io/badge/status-concluido-brightgreen)
+
 API REST desenvolvida em **Java com Spring Boot** para gerenciamento de tópicos de um fórum.
 O projeto foi desenvolvido como parte do **Challenge Back-End da Alura**, com foco na construção de uma API segura utilizando autenticação JWT e persistência em banco de dados relacional.
 
